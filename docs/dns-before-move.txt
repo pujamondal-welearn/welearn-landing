@@ -1,0 +1,50 @@
+Public DNS lookup of welearn-creators.com on 27 November 2026, before any move. It may NOT be complete: also export the full record list from the current DNS provider.
+
+# @ NS
+welearn-creators.com.	20937	IN	NS	nse2.squarespacedns.com.
+welearn-creators.com.	20937	IN	NS	nse4.squarespacedns.com.
+welearn-creators.com.	20937	IN	NS	nse1.squarespacedns.com.
+welearn-creators.com.	20937	IN	NS	nse3.squarespacedns.com.
+
+# @ A
+welearn-creators.com.	13737	IN	A	198.185.159.144
+welearn-creators.com.	13737	IN	A	198.49.23.145
+welearn-creators.com.	13737	IN	A	198.185.159.145
+welearn-creators.com.	13737	IN	A	198.49.23.144
+
+# @ AAAA
+(nothing found)
+
+# @ MX
+welearn-creators.com.	13737	IN	MX	5 alt2.aspmx.l.google.com.
+welearn-creators.com.	13737	IN	MX	10 alt4.aspmx.l.google.com.
+welearn-creators.com.	13737	IN	MX	5 alt1.aspmx.l.google.com.
+welearn-creators.com.	13737	IN	MX	10 alt3.aspmx.l.google.com.
+welearn-creators.com.	13737	IN	MX	1 aspmx.l.google.com.
+
+# @ TXT
+welearn-creators.com.	1137	IN	TXT	"google-site-verification=vOxKpNqmsaHSPHW3ACWf-W9SvutHliA336wn0JOH3fM"
+welearn-creators.com.	1137	IN	TXT	"brevo-code:f7a2a5e8afae3370c4b877c004b5b3c2"
+
+# @ CAA
+(nothing found)
+
+# @ DS
+welearn-creators.com.	86400	IN	DS	26939 8 2 961B1B742AD7DC8D09A0A5915755508DFBF5D1AADE69899736058358 BDEEA89D
+
+# www CNAME
+www.welearn-creators.com. 13781	IN	CNAME	ext-sq.squarespace.com.
+
+# _dmarc TXT
+_dmarc.welearn-creators.com. 1138 IN	TXT	"v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com"
+
+# google._domainkey TXT
+google._domainkey.welearn-creators.com.	1181 IN	TXT "v=DKIM1;k=rsa;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyk2vVLJNQLtWa6mepq6mriHHLZ9GVkN1BKINnFEhZDDDCAd6K6hoQ2/EWulvZtBiyEqHcijjvtBvYblNVxEYD/l12al9+wS8EiBzB1Po//q+efGKGbCAvUHTv3ZhHbNke+/iBONoT+ItKg6mfL0zr43K+pbaDjF3Xh/eoiWjlK0M5ZiQZUdIpivmCMyZRE2I7Xy" "okhUQF9VyiF4ONJ0VgbmKO5PqpuVPa+0vVD6/VF7782n6CIlC952GlRug5YSsvOsPQRbIxzGLMACDWuJrtu2C79mH1h07CnlaazIecI8aPSmL6+jSd33ceYOdgnHtylSahVUl25xW0oArTF9FGQIDAQAB"
+
+# brevo1._domainkey CNAME
+brevo1._domainkey.welearn-creators.com.	1181 IN	CNAME b1.welearn-creators-com.dkim.brevo.com.
+
+# brevo2._domainkey CNAME
+brevo2._domainkey.welearn-creators.com.	13781 IN CNAME b2.welearn-creators-com.dkim.brevo.com.
+
+

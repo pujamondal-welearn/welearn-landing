@@ -1,0 +1,143 @@
+{
+  "niches": [
+    {
+      "niche": "Business",
+      "active": true
+    },
+    {
+      "niche": "Ceramics",
+      "active": true
+    },
+    {
+      "niche": "Digital Art",
+      "active": true
+    },
+    {
+      "niche": "DIY & Craft",
+      "active": true
+    },
+    {
+      "niche": "Dog Training",
+      "active": false
+    },
+    {
+      "niche": "Fashion",
+      "active": false
+    },
+    {
+      "niche": "Food & Beverage",
+      "active": false
+    },
+    {
+      "niche": "Graphic Design",
+      "active": true
+    },
+    {
+      "niche": "Language",
+      "active": true
+    },
+    {
+      "niche": "Magic",
+      "active": true
+    },
+    {
+      "niche": "Beauty & Makeup",
+      "active": false
+    },
+    {
+      "niche": "Music",
+      "active": false
+    },
+    {
+      "niche": "Parenting & Relationships",
+      "active": true
+    },
+    {
+      "niche": "Photography & Videography",
+      "active": true
+    },
+    {
+      "niche": "Printmaking",
+      "active": true
+    },
+    {
+      "niche": "Software",
+      "active": true
+    },
+    {
+      "niche": "Sports & Health",
+      "active": false
+    },
+    {
+      "niche": "Traditional Art",
+      "active": true
+    },
+    {
+      "niche": "Traditional Art/Digital Art",
+      "active": true
+    },
+    {
+      "niche": "Woodwork",
+      "active": true
+    },
+    {
+      "niche": "Cognitive Performance",
+      "active": true
+    },
+    {
+      "niche": "Others",
+      "active": false
+    }
+  ],
+  "countries": [
+    {
+      "option": "USA",
+      "show_in_home_question": true,
+      "show_in_audience_question": true,
+      "qualifies_as_home_country": true,
+      "active": true
+    },
+    {
+      "option": "Europe (any country)",
+      "show_in_home_question": true,
+      "show_in_audience_question": true,
+      "qualifies_as_home_country": true,
+      "active": true
+    },
+    {
+      "option": "UK",
+      "show_in_home_question": true,
+      "show_in_audience_question": true,
+      "qualifies_as_home_country": true,
+      "active": true
+    },
+    {
+      "option": "Canada",
+      "show_in_home_question": true,
+      "show_in_audience_question": true,
+      "qualifies_as_home_country": true,
+      "active": true
+    },
+    {
+      "option": "Australia",
+      "show_in_home_question": true,
+      "show_in_audience_question": true,
+      "qualifies_as_home_country": true,
+      "active": true
+    },
+    {
+      "option": "The Netherlands",
+      "show_in_home_question": true,
+      "show_in_audience_question": true,
+      "qualifies_as_home_country": true,
+      "active": true
+    },
+    {
+      "option": "Others",
+      "show_in_home_question": true,
+      "show_in_audience_question": true,
+      "qualifies_as_home_country": false,
+      "active": true
+    }
+  ]
+}
